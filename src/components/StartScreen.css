@@ -1,0 +1,30 @@
+.start h1 {
+  font-size: 3.5em;
+}
+
+.start p {
+  margin-bottom: 2em;
+  color: #ecfa00;
+}
+
+.difficulty-select {
+  margin: 2em 0;
+}
+
+.difficulty-select button {
+  margin: 0 1em;
+  font-size: 1em;
+  padding: 0.5em 1em;
+}
+
+.difficulty-select button.easy {
+  background: #4CAF50;
+}
+
+.difficulty-select button.hard {
+  background: #f44336;
+}
+
+.difficulty-select button:hover {
+  transform: scale(1.05);
+}

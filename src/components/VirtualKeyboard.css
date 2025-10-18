@@ -1,0 +1,48 @@
+.virtual-keyboard {
+  margin-top: 2em;
+  user-select: none;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  margin: 0.3em 0;
+}
+
+.virtual-keyboard button {
+  margin: 0.2em;
+  width: 40px;
+  height: 40px;
+  font-size: 1em;
+  border-radius: 5px;
+  background: #1646a0;
+  color: white;
+  border: 1px solid #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.virtual-keyboard button:hover:not(:disabled) {
+  background: #0923af;
+  transform: scale(1.1);
+}
+
+.virtual-keyboard button.used {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.virtual-keyboard button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .virtual-keyboard button {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9em;
+    margin: 0.1em;
+  }
+}
